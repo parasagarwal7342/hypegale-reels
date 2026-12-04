@@ -35,3 +35,12 @@ Caption-ready: Photos via Wikimedia Commons: Vu Hoang (CC BY 2.0); PinkBeachPlan
 - "Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" by EmDee, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File%3ABelgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg
 
 Caption-ready: Photos via Wikimedia Commons: Trougnouf (Benoit Brummer) (CC BY 4.0); W.carter (CC BY 4.0); Christopher Bowns (CC BY SA 2.0); jeffowenphotos (CC BY 2.0); CEphoto, Uwe Aranas (CC BY SA 3.0); EmDee (CC BY SA 4.0).
+
+## Day 5–8 reel covers (posts/covers/day5.jpg to day8.jpg)
+
+- Day 5: "WAIC_2025_-_Alibaba_Quark_Glasses_01.jpg" by Xuthoria, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File:WAIC_2025_-_Alibaba_Quark_Glasses_01.jpg
+- Day 6: "Omega_3_capsules_in_a_bottle_(52715343808).jpg" by Jernej Furman from Slovenia, CC-BY-2.0, https://commons.wikimedia.org/wiki/File:Omega_3_capsules_in_a_bottle_(52715343808).jpg
+- Day 7: "Economy_class_cabin_interior_of_Boeing_737_MAX_aircraft_of_Flydubai,_2022.jpg" by Kgbo, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File:Economy_class_cabin_interior_of_Boeing_737_MAX_aircraft_of_Flydubai,_2022.jpg
+- Day 8: "Brooks_Ghost_14_GTX.jpg" by Petar Milošević, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File:Brooks_Ghost_14_GTX.jpg
+
+Caption-ready (add to that day's first comment): Day 5: Cover photo: Xuthoria (CC BY SA 4.0) via Wikimedia Commons. Day 6: Cover photo: Jernej Furman (CC BY 2.0) via Wikimedia Commons. Day 7: Cover photo: Kgbo (CC BY SA 4.0) via Wikimedia Commons. Day 8: Cover photo: Petar Milošević (CC BY SA 4.0) via Wikimedia Commons.
