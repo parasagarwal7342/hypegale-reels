@@ -1,0 +1,37 @@
+# Photo credits for HypeGale reels
+
+All photos are from Wikimedia Commons under free licenses (public domain, CC0, CC BY or CC BY-SA), checked on 3 Dec 2026. CC BY and CC BY-SA photos need the credit line below. Paste a reel's lines into its caption or first comment.
+
+## Holiday shipping deadlines (shipping.mp4)
+
+- "Couple_sharing_christmas_presents.jpg" by Nenad Stojkovic, CC-BY-2.0, https://commons.wikimedia.org/wiki/File%3ACouple_sharing_christmas_presents.jpg
+- "Service_counter_at_US_Post_Office_in_Provo,_Utah.JPG" by An Errant Knight, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File%3AService_counter_at_US_Post_Office_in_Provo%2C_Utah.JPG
+- "Christmas_parcels_delivery_van_in_Brisbane,_Australia,_2023.jpg" by Kgbo, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File%3AChristmas_parcels_delivery_van_in_Brisbane%2C_Australia%2C_2023.jpg
+- "(1)FedEx_airliner.jpg" by Sardaka, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File%3A%281%29FedEx_airliner.jpg
+- "UPS_Logistics_Truck_at_Nippon-Bashi.jpg" by Mr.ちゅらさん, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File%3AUPS_Logistics_Truck_at_Nippon-Bashi.jpg
+- "2025_Bristol_Christmas_Market_-_November_2025.jpg" by Captain Galaxy, CC-BY-4.0, https://commons.wikimedia.org/wiki/File%3A2025_Bristol_Christmas_Market_-_November_2025.jpg
+
+Caption-ready: Photos via Wikimedia Commons: Nenad Stojkovic (CC BY 2.0); An Errant Knight (CC BY SA 4.0); Kgbo (CC BY SA 4.0); Sardaka (CC BY SA 4.0); Mr.ちゅらさん (CC BY SA 4.0); Captain Galaxy (CC BY 4.0).
+
+## Spotify Wrapped 2026 (spotify.mp4)
+
+- "Woman_listening_music_on_her_smartphone_(50810304846).jpg" by Vu Hoang, CC-BY-2.0, https://commons.wikimedia.org/wiki/File%3AWoman_listening_music_on_her_smartphone_%2850810304846%29.jpg
+- "Beach-Please-2022-crowd-stage-lights-night-performance.jpg" by PinkBeachPlanet, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File%3ABeach-Please-2022-crowd-stage-lights-night-performance.jpg
+- "Groove_and_needle_in_close_embrace_from_beginning_to_end.jpg" by Franz van Duns, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File%3AGroove_and_needle_in_close_embrace_from_beginning_to_end.jpg
+- "Crowd_at_night_at_WBF_2019.jpg" by JIP, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File%3ACrowd_at_night_at_WBF_2019.jpg
+- "Spotify_HK_Stockholm.jpg" by Goombah, CC-ZERO, https://commons.wikimedia.org/wiki/File%3ASpotify_HK_Stockholm.jpg
+- "A_large_crowd_enjoys_a_music_concert_illuminated_by_colorful_lights_and_a_stunning_stage_display.jpg" by Shixart1985, CC-BY-2.0, https://commons.wikimedia.org/wiki/File%3AA_large_crowd_enjoys_a_music_concert_illuminated_by_colorful_lights_and_a_stunning_stage_display.jpg
+
+Caption-ready: Photos via Wikimedia Commons: Vu Hoang (CC BY 2.0); PinkBeachPlanet (CC BY SA 4.0); Franz van Duns (CC BY SA 4.0); JIP (CC BY SA 4.0); Shixart1985 (CC BY 2.0).
+
+## EU software liability rules (eu_liability.mp4)
+
+- "Coder_screen_shot.webp" by Wikideas1, CC-ZERO, https://commons.wikimedia.org/wiki/File%3ACoder_screen_shot.webp
+- "Berlaymont_building_(DSCF7542-DSCF7548).jpg" by Trougnouf (Benoit Brummer), CC-BY-4.0, https://commons.wikimedia.org/wiki/File%3ABerlaymont_building_%28DSCF7542-DSCF7548%29.jpg
+- "Fat_cat_drawing_on_a_Bright_robot_vacuum_cleaner_in_Tuntorp,_Brastad.jpg" by W.carter, CC-BY-4.0, https://commons.wikimedia.org/wiki/File%3AFat_cat_drawing_on_a_Bright_robot_vacuum_cleaner_in_Tuntorp%2C_Brastad.jpg
+- "Virginia_Tech_-_data_center.jpg" by Christopher Bowns, CC-BY-SA-2.0, https://commons.wikimedia.org/wiki/File%3AVirginia_Tech_-_data_center.jpg
+- "Hemicycle_of_Louise_Weiss_building_of_the_European_Parliament,_Strasbourg.jpg" by jeffowenphotos, CC-BY-2.0, https://commons.wikimedia.org/wiki/File%3AHemicycle_of_Louise_Weiss_building_of_the_European_Parliament%2C_Strasbourg.jpg
+- "Zeebrugge_Belgium_Signpost-with-EU-Flag-and-Belgium-Flag-01.jpg" by CEphoto, Uwe Aranas, CC-BY-SA-3.0, https://commons.wikimedia.org/wiki/File%3AZeebrugge_Belgium_Signpost-with-EU-Flag-and-Belgium-Flag-01.jpg
+- "Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" by EmDee, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File%3ABelgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg
+
+Caption-ready: Photos via Wikimedia Commons: Trougnouf (Benoit Brummer) (CC BY 4.0); W.carter (CC BY 4.0); Christopher Bowns (CC BY SA 2.0); jeffowenphotos (CC BY 2.0); CEphoto, Uwe Aranas (CC BY SA 3.0); EmDee (CC BY SA 4.0).
