@@ -44,3 +44,11 @@ Caption-ready: Photos via Wikimedia Commons: Trougnouf (Benoit Brummer) (CC BY 4
 - Day 8: "Brooks_Ghost_14_GTX.jpg" by Petar Milošević, CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File:Brooks_Ghost_14_GTX.jpg
 
 Caption-ready (add to that day's first comment): Day 5: Cover photo: Xuthoria (CC BY SA 4.0) via Wikimedia Commons. Day 6: Cover photo: Jernej Furman (CC BY 2.0) via Wikimedia Commons. Day 7: Cover photo: Kgbo (CC BY SA 4.0) via Wikimedia Commons. Day 8: Cover photo: Petar Milošević (CC BY SA 4.0) via Wikimedia Commons.
+
+## December best-of reels (Dec 2026)
+
+- Steam Machine: Photos via Wikimedia Commons: Chris Olszewski (CC BY SA 4.0); Kenming Wang from Taipei, Taiwan (CC BY SA 2.0); Daisuke Murase (CC BY SA 2.0); Osh33m (CC BY SA 4.0); Brian Wong (CC BY SA 2.0).
+- Flying on Christmas Day: Photos via Wikimedia Commons: Kgbo (CC BY SA 4.0); Nick-D (CC BY SA 4.0); Tmeers91 (CC BY SA 4.0); RoyZuoMedia (CC BY SA 4.0); Shawn from Airdrie, Canada (CC BY SA 2.0).
+- Spain's 3-minute rule: Photos via Wikimedia Commons: Leonardo Angelini (CC BY 2.0); Petiatil (talk) on Wikipedia-en. (PD USER W); Daderot (PD SELF); Kskhh (CC BY SA 4.0); Pokemonprime (CC BY 4.0); Jebulon (CC0).
+- MacBook Neo: Photos via Wikimedia Commons: www.Pixel.la Free Stock Photos (CC0); Flickr user Butz.2013 (CC BY 2.0); Tulane Public Relations (CC BY 2.0); TheumasNL (CC BY SA 4.0).
+- December's best: Photos via Wikimedia Commons: Kgbo (CC BY SA 4.0); Kenming Wang from Taipei, Taiwan (CC BY SA 2.0); Tmeers91 (CC BY SA 4.0); Flickr user Butz.2013 (CC BY 2.0); Petiatil (talk) on Wikipedia-en. (PD USER W); Chris Olszewski (CC BY SA 4.0).
