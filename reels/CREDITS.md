@@ -52,3 +52,12 @@ Caption-ready (add to that day's first comment): Day 5: Cover photo: Xuthoria (C
 - Spain's 3-minute rule: Photos via Wikimedia Commons: Leonardo Angelini (CC BY 2.0); Petiatil (talk) on Wikipedia-en. (PD USER W); Daderot (PD SELF); Kskhh (CC BY SA 4.0); Pokemonprime (CC BY 4.0); Jebulon (CC0).
 - MacBook Neo: Photos via Wikimedia Commons: www.Pixel.la Free Stock Photos (CC0); Flickr user Butz.2013 (CC BY 2.0); Tulane Public Relations (CC BY 2.0); TheumasNL (CC BY SA 4.0).
 - December's best: Photos via Wikimedia Commons: Kgbo (CC BY SA 4.0); Kenming Wang from Taipei, Taiwan (CC BY SA 2.0); Tmeers91 (CC BY SA 4.0); Flickr user Butz.2013 (CC BY 2.0); Petiatil (talk) on Wikipedia-en. (PD USER W); Chris Olszewski (CC BY SA 4.0).
+
+## Late-December reels (Dec 2026)
+
+- Dry January: Photos via Wikimedia Commons: Wilfredo Rafael Rodriguez Hernandez (CC0); Kristoffer Trolle (CC BY 2.0); Misaochaaan (CC BY SA 3.0); Zmrob25 (CC BY SA 4.0).
+- UK under-16 ban: Photos via Wikimedia Commons: mikemacmarketing (CC BY 2.0); Diliff (CC BY SA 2.5); Gauthier DELECROIX - 郭天 from Qingdao, China (CC BY 2.0); Olybrius (CC BY SA 4.0).
+- YouTube TV: Photos via Wikimedia Commons: Evert F. Baumgardner (public domain, US Government); Dmitry Makeev (CC BY SA 4.0); Shixart1985 (CC BY 2.0); Raimond Spekking (CC BY SA 4.0); Basile Morin (CC BY SA 4.0).
+- Deutschlandticket: Photos via Wikimedia Commons: Daderot (CC0); Martin Falbisoner (CC BY SA 4.0); Florian Fèvre (CC BY SA 4.0); Martin Falbisoner (CC BY SA 3.0); Ermell (CC BY SA 4.0).
+- Discord: Photos via Wikimedia Commons: Panelxf (CC0); SankalpSasnur (CC0); Oboy2009 (CC BY SA 4.0); Lapalmauz (CC BY SA 4.0).
+- AI chatbot toys: Photos via Wikimedia Commons: Chenspec (CC BY SA 4.0); Gzzz (CC BY SA 4.0); Scoid (CC BY SA 4.0).
